@@ -6,8 +6,8 @@ I was born and raised in Milan, so one of my goals is to visit places as far awa
 
 ## Coursework & Projects
 
-* [Learn Web](https://github.com/ale66/learn-web) — Official repository for the Web Communication course, containing lecture slides, notes, and coding examples.
-* [MA COM Refactoring Project](https://github.com/ale66/learn-web-playground-2026-27/tree/main/essays/airahreyes) — My refactored version of the MA COM program webpage, built with semantic HTML and custom CSS.
+* **[Asia on a Budget](https://airahreyes.github.io/asia-on-a-budget)** — Exam project for Web Communication: a practical travel guide and daily cost estimator for students traveling across Asia.
+* **[Asia on a Budget – Presentation](https://airahreyes.github.io/asia-on-a-budget/presentation/presentation.html)** — Reveal.js pitch deck presenting the concept, technologies used, and lessons learnt.
 
 ## Campus
 
